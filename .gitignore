@@ -1,0 +1,36 @@
+# Node dependencies
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build and coverage folders
+build/
+coverage/
+
+# OS/system files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+# Node dependencies
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build and coverage folders
+build/
+coverage/
+
+# OS/system files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
